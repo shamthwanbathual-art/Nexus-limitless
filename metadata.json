@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Limitless",
+  "description": "The ultimate AI developer studio. Build websites, platforms, games, and apps with a unified team of advanced AI models working in perfect harmony.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}
